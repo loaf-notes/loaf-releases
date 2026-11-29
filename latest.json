@@ -1,33 +1,33 @@
 {
   "schema": 1,
-  "generated": "2026-11-28T22:23:02Z",
+  "generated": "2026-11-29T20:43:32Z",
   "channels": {
     "stable": {
       "version": "0.15.1",
-      "build": 3634430,
-      "released": "2026-11-28T22:23:02Z",
+      "build": 3635766,
+      "released": "2026-11-29T20:43:32Z",
       "notes": "- Общее пространство на новом устройстве открывается в несколько раз быстрее: заметки и файлы скачиваются параллельно, а не по одной. Сначала приходят недавние заметки, и список заполняется прямо во время загрузки, а не после неё\n- Поиск после правки заметки с большим вложением (скан, md-файл) обновляется в несколько раз быстрее\n- Поиск: блок кода, внутри которого есть строка вроде «```python», больше не обрывается на ней; запрос «NOT !» больше не исключает следующее слово; фильтр по времени правильно сравнивает время с разными часовыми поясами\n- После обновления Loaf один раз перестроит поиск каждого пространства, это несколько секунд в фоне",
       "platforms": {
         "macos": {
           "version": "0.15.1",
-          "build": 3634430,
-          "url": "https://github.com/loaf-notes/loaf-releases/releases/download/v0.15.1%2B3634430/Loaf-0.15.1-3634430.dmg",
-          "sha256": "05dd73d6ab409b52046f79e16a23d1e8f36a0f72072e47a19a88f071e60236ae",
-          "size": 36577328
+          "build": 3635766,
+          "url": "https://github.com/loaf-notes/loaf-releases/releases/download/v0.15.1%2B3635766/Loaf-0.15.1-3635766.dmg",
+          "sha256": "c95ce9f807e327ee8b8e6223318f430f410cffed1455abff42b19ed2129b0bf5",
+          "size": 36228077
         },
         "windows": {
           "version": "0.15.1",
-          "build": 3634430,
-          "setupUrl": "https://github.com/loaf-notes/loaf-releases/releases/download/v0.15.1%2B3634430/Loaf-0.15.1-windows-setup.exe",
-          "setupSha256": "7d4b1544d80bfc7ee49930a94aeffe6c21ac0e93c8e4510376805f779f37a228",
-          "setupSize": 17364423,
-          "zipUrl": "https://github.com/loaf-notes/loaf-releases/releases/download/v0.15.1%2B3634430/Loaf-0.15.1-windows-x64.zip",
-          "zipSha256": "ea96a64f900f5ea255dbb4d3c03c628d69fcd340e61e4d2764dfc2c318f3f53d",
-          "zipSize": 23587707
+          "build": 3635766,
+          "setupUrl": "https://github.com/loaf-notes/loaf-releases/releases/download/v0.15.1%2B3635766/Loaf-0.15.1-windows-setup.exe",
+          "setupSha256": "a4ae087c605da7e263fc6d0882ffc68a1c87ded3fea249fd0a3745d3ce027fc1",
+          "setupSize": 17262553,
+          "zipUrl": "https://github.com/loaf-notes/loaf-releases/releases/download/v0.15.1%2B3635766/Loaf-0.15.1-windows-x64.zip",
+          "zipSha256": "03d0db5f52e67fbff986a70444b750fd35dcc46f1345e2f3d7d8ca037af75f0f",
+          "zipSize": 23422059
         },
         "ios": {
           "version": "0.15.1",
-          "testflightBuild": 3634430
+          "testflightBuild": 3635766
         }
       }
     }
